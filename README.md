@@ -62,7 +62,7 @@ Follow these steps to set up and run the project locally:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Ayushraj08/execution.git
+git clone https://github.com/AdityaSharma1607/execution.git
 cd execution
 ```
 ### 2. Create Virtual Environment & Install Dependencies
@@ -105,4 +105,4 @@ We provide sample datasets under the `backend/data` folder for:
 ---
 
 ## 🤝 Contributors
-- **Ayush Raj (https://www.linkedin.com/in/ayussh-raj/)** – Developer & Architect  
+- **Aditya Sharma (https://www.linkedin.com/in/aditya-sharma-156979229/)** – Developer & Architect  
